@@ -40,7 +40,7 @@
     "typescript": "6.0.3"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-code": "2.1.330",
+    "@anthropic-ai/claude-code": "2.1.332",
     "@astrojs/check": "0.9.12",
     "@astrojs/ts-content-mapper": "^0.2.0",
     "@clerk/testing": "2.3.9",
