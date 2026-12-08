@@ -11,7 +11,7 @@
     "@clerk/backend": "3.36.0",
     "@clerk/ui": "1.47.2",
     "@deno/astro-adapter": "0.6.0",
-    "@google/genai": "3.6.1",
+    "@google/genai": "3.7.0",
     "@iconify-json/basil": "1.2.4",
     "@iconify-json/hugeicons": "1.2.36",
     "@iconify-json/mingcute": "1.2.10",
@@ -40,7 +40,7 @@
     "typescript": "6.0.3"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-code": "2.1.332",
+    "@anthropic-ai/claude-code": "2.1.337",
     "@astrojs/check": "0.9.12",
     "@astrojs/ts-content-mapper": "^0.2.0",
     "@clerk/testing": "2.3.13",
