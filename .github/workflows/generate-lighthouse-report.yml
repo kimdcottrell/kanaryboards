@@ -28,7 +28,7 @@ jobs:
           repository: ${{ github.repository }}
 
       - name: Audit URLs using Lighthouse (mobile)
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             ${{ steps.preview-url.outputs.base_url }}
@@ -61,7 +61,7 @@ jobs:
           EOF
 
       - name: Audit URLs using Lighthouse (desktop)
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             ${{ steps.preview-url.outputs.base_url }}
