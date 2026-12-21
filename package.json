@@ -23,7 +23,7 @@
     "@tailwindcss/typography": "0.5.20",
     "@tailwindcss/vite": "4.3.5",
     "animejs": "^5.0.0",
-    "astro": "7.5.1",
+    "astro": "7.5.2",
     "astro-seo": "1.2.0",
     "astro-seo-schema": "7.0.2",
     "dayjs": "1.11.23",
