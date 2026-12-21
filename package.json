@@ -13,7 +13,7 @@
     "@deno/astro-adapter": "0.6.0",
     "@google/genai": "3.12.0",
     "@iconify-json/basil": "1.2.4",
-    "@iconify-json/hugeicons": "1.2.36",
+    "@iconify-json/hugeicons": "1.2.37",
     "@iconify-json/mingcute": "1.2.10",
     "@iconify/tailwind4": "1.2.3",
     "@lyfie/luthor": "2.11.15",
