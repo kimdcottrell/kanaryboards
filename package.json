@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@astrojs/react": "7.1.10",
+    "@astrojs/react": "7.1.11",
     "@astrojs/sitemap": "3.7.8",
     "@catppuccin/tailwindcss": "1.0.0",
     "@clerk/astro": "4.2.1",
@@ -23,7 +23,7 @@
     "@tailwindcss/typography": "0.5.20",
     "@tailwindcss/vite": "4.3.5",
     "animejs": "^5.0.0",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "astro-seo": "1.2.0",
     "astro-seo-schema": "7.0.2",
     "dayjs": "1.11.23",
